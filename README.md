@@ -61,3 +61,7 @@ Traditional paper-based voting systems are time-consuming and prone to counting 
 
 ## 10. Conclusion
 The proposed Electronic Voting Machine provides an affordable and efficient alternative to manual voting methods for small-scale elections. It improves vote-counting accuracy, controlled access, and data reliability through a microcontroller-based approach.
+
+
+## Circuit Diagram
+![EVM Circuit Diagram](EVM-Circuit-Diagram.png)
