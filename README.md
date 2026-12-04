@@ -65,3 +65,12 @@ The proposed Electronic Voting Machine provides an affordable and efficient alte
 
 ## Circuit Diagram
 ![EVM Circuit Diagram](EVM%20Circuit%20Diagram.png)
+
+
+## Prototype/ Hardware Demonstration
+
+![EVM Front View](images/EVM%20Front%20View.jpeg)
+
+![EVM Circuit Setup](images/EVM%20Circuit%20Setup.jpeg)
+
+![EVM Working](https://youtube.com/shorts/KRrNe2a_v5U)
