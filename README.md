@@ -69,8 +69,8 @@ The proposed Electronic Voting Machine provides an affordable and efficient alte
 
 ## Prototype/ Hardware Demonstration
 
-![EVM Front View](images/EVM%20Front%20View.jpeg)
+![EVM Front View](images/EVM%20Front%20View.jpg)
 
-![EVM Circuit Setup](images/EVM%20Circuit%20Setup.jpeg)
+![EVM Circuit Setup](images/EVM%20Circuit%20Setup.jpg)
 
 ![EVM Working](https://youtube.com/shorts/KRrNe2a_v5U)
